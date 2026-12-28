@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "svc_lan",
+  "version": "${version}",
+  "name": "SVC Offline LAN",
+  "description": "LAN fallback for Simple Voice Chat on servers that do not have it. No relay, no accounts.",
+  "icon": "assets/svc_lan/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.svclan.client.SvcLanClient"],
+    "voicechat": ["dev.svclan.client.SvcLanPlugin"],
+    "modmenu": ["dev.svclan.client.ModMenuIntegration"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "26.3.x",
+    "java": ">=25",
+    "fabric-api": ">=0.160.5",
+    "voicechat": ">=2.6.23 <2.7.0-"
+  },
+  "suggests": { "modmenu": "*" }
+}

@@ -1,0 +1,22 @@
+{
+  "key.svc_lan.open": "Open LAN voice settings",
+  "key.category.svc_lan.main": "SVC Offline LAN",
+  "screen.svc_lan.title": "SVC Offline LAN",
+  "screen.svc_lan.manual_peers": "Manual peers",
+  "screen.svc_lan.room": "Room override",
+  "screen.svc_lan.key": "Room key",
+  "screen.svc_lan.range": "Range (blocks)",
+  "screen.svc_lan.wait": "SVC wait (s)",
+  "screen.svc_lan.enabled.on": "Fallback: on",
+  "screen.svc_lan.enabled.off": "Fallback: off",
+  "screen.svc_lan.proximity.on": "Proximity: on",
+  "screen.svc_lan.proximity.off": "Proximity: off",
+  "screen.svc_lan.save": "Save",
+  "screen.svc_lan.groups": "Groups...",
+  "screen.svc_lan.group_title": "LAN groups",
+  "screen.svc_lan.group_name": "Name",
+  "screen.svc_lan.group_password": "Password",
+  "screen.svc_lan.group_join": "Join / create",
+  "screen.svc_lan.group_leave": "Leave",
+  "screen.svc_lan.reconnect": "Reconnect"
+}
